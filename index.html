@@ -72,6 +72,7 @@
         linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
       background-size: 48px 48px;
       opacity: .45;
+      -webkit-mask-image: linear-gradient(to bottom, #000, transparent 88%);
       mask-image: linear-gradient(to bottom, #000, transparent 88%);
     }
     #binary-background {
@@ -84,7 +85,7 @@
     .container { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
     .mono { font-family: var(--mono); letter-spacing: .08em; }
     .topbar {
-      position: sticky; top: 0; z-index: 50; backdrop-filter: blur(18px);
+      position: sticky; top: 0; z-index: 50; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
       background: color-mix(in srgb, var(--bg) 82%, transparent);
       border-bottom: 1px solid var(--line);
     }
@@ -188,7 +189,7 @@
     .reveal.visible { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
     @media (max-width: 850px) {
-      .hero { grid-template-columns: 1fr; min-height: auto; padding: 76px 0 55px; gap: 35px; }
+      .hero { grid-template-columns: 1fr; min-height: 0; padding: 76px 0 55px; gap: 35px; }
       .hero-card { max-width: 580px; }
       .about-grid, .contact-grid { grid-template-columns: 1fr; }
       .skills-grid, .projects-grid { grid-template-columns: repeat(2, 1fr); }
